@@ -1,0 +1,37 @@
+# --- Byte-compiled / cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Environment / secrets / local config ---
+.env
+config.json
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Data (keep folder, ignore files) ---
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.json
+!data/.gitkeep
+
+# --- Outputs ---
+speicher_daten/

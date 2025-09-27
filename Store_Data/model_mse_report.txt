@@ -1,0 +1,11 @@
+Model comparison (MSE, smaller is better)
+-----------------------------------------
+Rank  Model                                  MSE             Δ        Δ%
+------------------------------------------------------------------------
+   1  KNNModel                           17.2488        0.0000     0.00%
+   2  DecisionTreeModel                  25.1071        7.8583    45.56%
+   3  LinearRegressionModel              27.1980        9.9493    57.68%
+   4  FeedForwardNN                      31.6561       14.4074    83.53%
+
+Recommendation:
+→ Best model: 'KNNModel' with MSE=17.2488 (reference).

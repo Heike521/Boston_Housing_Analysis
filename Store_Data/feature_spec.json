@@ -1,0 +1,48 @@
+{
+  "columns_after_transform": [
+    "CRIM",
+    "ZN",
+    "INDUS",
+    "NOX",
+    "RM",
+    "AGE",
+    "DIS",
+    "TAX",
+    "PTRATIO",
+    "B",
+    "LSTAT",
+    "MEDV",
+    "CRIM_log",
+    "RAD_2",
+    "RAD_3",
+    "RAD_4",
+    "RAD_5",
+    "RAD_6",
+    "RAD_7",
+    "RAD_8",
+    "RAD_24",
+    "CHAS_1"
+  ],
+  "scaled_columns": [
+    "CRIM",
+    "ZN",
+    "INDUS",
+    "NOX",
+    "RM",
+    "AGE",
+    "DIS",
+    "TAX",
+    "PTRATIO",
+    "B",
+    "LSTAT",
+    "CRIM_log"
+  ],
+  "target_col": "MEDV",
+  "one_hot_encoded_cols": [
+    "RAD",
+    "CHAS"
+  ],
+  "dropna_mode": "impute_median",
+  "outlier_method": "iqr",
+  "low_cardinality_threshold": 12
+}

@@ -1,0 +1,24 @@
+{
+  "num_na_imputed_median": 0,
+  "duplicates_removed": 0,
+  "rows_dropped_outliers_iqr": 208,
+  "encoded_columns": [
+    "RAD",
+    "CHAS"
+  ],
+  "scaled_columns": [
+    "CRIM",
+    "ZN",
+    "INDUS",
+    "NOX",
+    "RM",
+    "AGE",
+    "DIS",
+    "TAX",
+    "PTRATIO",
+    "B",
+    "LSTAT",
+    "CRIM_log"
+  ],
+  "rows_after": 298
+}
